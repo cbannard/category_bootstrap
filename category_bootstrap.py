@@ -14,9 +14,7 @@ import pandas as pd
 from scipy import sparse
 import inspect
 
-
-_WORD_CHAR_RE = re.compile(r"[A-Za-z]")
-
+_WORD_CHAR_RE = re.compile(r”[^\W\d_]“)
 
 def _is_word_token(tok):
     """
